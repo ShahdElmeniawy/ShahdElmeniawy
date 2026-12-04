@@ -7,7 +7,7 @@
 <br>
 <br>
 <div align="center">
-  <img src="assets/typing.svg" alt="Typing SVG" />
+  <img src="https://raw.githubusercontent.com/ShahdElmeniawy/ShahdElmeniawy/main/images/typing.svg" alt="Typing SVG" />
 </div>
 
 <br/>
